@@ -19,7 +19,7 @@ To try this feature, you can download our second small example dataset by follow
 2. Import the manifest file into PheWeb2:
 
    ```
-   pheweb2 phenolist import-phenolist /manifest-exemple-2.csv
+   pheweb2 phenolist import-phenolist /manifest-example-2.csv
    ```
 
    This command creates a new `pheno-list.json` file in the root directory; the previous one is moved to `generated-by-pheweb/backups/`.
